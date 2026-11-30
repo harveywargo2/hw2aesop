@@ -1,5 +1,43 @@
 # Dividends Still Don't Lie
 
+# Chapter 1
+## Page 25 <> Cash Generation 
+- Generating sufficient cash to meet your needs will be a primary objective until you die. 
+- During the employment years, wages provide for current needs while investing for the future. 
+- Invested cash will generate cash to meet your needs when your wages are no longer your primary sources of income. 
+- Your level of success in this endeavor can be positively impacted by a modicum of financial planning.
+
+#### Page 26 <> Cash Generation 
+- The cost of living and the average life span will most likely continue to increase. 
+- Prepared for the rising cost of the practical necessities for a greater amount of time. 
+- This is to say you are going to need a lot of cash.
+
+#### Page 28 <> Goals & Objectives
+- If you know what your goals and objectives are, you are well on your way to achieving investment success. 
+
+#### Page 28 <> Successful Investing 
+1. Know the end goal(s) of why you are investing 
+2. Use an investment approach that makes sense to you and can generate returns sufficient to meet your goals 
+3. Keep an eye on taxes and expenses
+
+#### Page 32 <> Performance Oriented 
+1. Understand what you need so you can establish achievable goals
+2. Investments with the highest probability for meeting those goals
+3. Limit taxes and expenses.
+
+#### Page 33-34 <> Dividend Value Theory
+- The price of a stock is driven by its yield. 
+- As investors rush in to lock down the high yield, their buying pushes the price higher. 
+- Eventually the price reaches an area where the current yield is no longer attractive and buying stops. 
+- With no new buyers to push the stock price higher, inertia sets in and the price begins to decline. 
+- At this juncture the early buyers will begin to sell and lock in their profits. 
+- Later investors see their profits evaporating, they will also sell to salvage what they can of their profits and principal. 
+- Selling will push the yield back up to an area where once again it is sufficient to attract new buying interest.
+
+
+## Chapter 2
+
+
 ## Notable
 Speculation (p. 13)
 - Speculators hope that the price of a stock will go up and reward them with profits. 
