@@ -1,13 +1,13 @@
 # Dividends Still Don't Lie
 
-# Chapter 1
-## Page 25 <> Cash Generation 
+## Chapter 1
+### Page 25 <> Cash Generation 
 - Generating sufficient cash to meet your needs will be a primary objective until you die. 
 - During the employment years, wages provide for current needs while investing for the future. 
 - Invested cash will generate cash to meet your needs when your wages are no longer your primary sources of income. 
 - Your level of success in this endeavor can be positively impacted by a modicum of financial planning.
 
-#### Page 26 <> Cash Generation 
+### Page 26 <> Cash Generation 
 - The cost of living and the average life span will most likely continue to increase. 
 - Prepared for the rising cost of the practical necessities for a greater amount of time. 
 - This is to say you are going to need a lot of cash.
