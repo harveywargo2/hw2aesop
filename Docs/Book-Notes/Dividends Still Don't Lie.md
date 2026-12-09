@@ -1,6 +1,6 @@
 # Dividends Still Don't Lie
 ## References
-- https://www.amazon.com/dp/0470581565/?bestFormat=true&k=dividends%20still%20don%27t%20lie&ref_=nb_sb_ss_w_scx-ent-pd-bk-d_k1_1_10_de&crid=8XXMOO1K69OA&sprefix=dividends%20
+- [Book Link - Dividends Still Don't Lie](https://www.amazon.com/dp/0470581565/?bestFormat=true&k=dividends%20still%20don%27t%20lie&ref_=nb_sb_ss_w_scx-ent-pd-bk-d_k1_1_10_de&crid=8XXMOO1K69OA&sprefix=dividends%20)
 
 ## Chapter 1: First Things First
 #### Page 25 <> Cash Generation 
@@ -122,60 +122,97 @@ Capital Gains + Dividends Recieved = Total Return
 
 ## Chapter 4: Quality & Blue Chip Stocks 
 
-## Notable
-Speculation (p. 13)
-- Speculators hope that the price of a stock will go up and reward them with profits. 
-- Investors know that stocks that pay dividends go up too. 
-- Meanwhile, they are getting a return on their capital. 
-- They believe the old adage: A bird in the hand is worth two in the bush.
- 
-Disciplined Investing (p. 159)
-- Investors also don’t have to be particularly talented, but they do have to be disciplined. 
-- At the end of the day, if you work hard and are smart enough to save money, then you are entirely capable of managing it.
+#### Page 82-83 <> Quality Measures
+1. Financial performance is the first measure of quality. 
+  - This includes the company’s record of earnings
+  - dividends
+  - debt-to-equity ratio
+  - dividend payout ratio
+  - book value
+  - cash flow
+2. Production performance is the second measure of quality. 
+  - Company that manufactures useful products or services
+  - Actively pursues research and development of new products or services 
+3. Investment performance
+  - Reflected in long-term capital gains and dividend growth
+  - A well-managed company with a strong financial performance 
+
+#### Page 84-85 <> Six Criteria
+1. The dividend has increased five times in the past 12 years. 
+2. S&P Quality ranks the stock in the “A” category. 
+3. There are at least 5,000,000 shares outstanding. 
+4. There are at least 80 institutional investors. 
+5. The company has at least 25 years of uninterrupted dividends.
+6. Earnings have improved in at least seven of the last 12 years.
+
+## Chapter 5: Value & Blue Chip Stocks
+#### Page 101-102 <> PE
+- The price-earnings or P/E ratio is the most commonly used measure of value. I
+- High P/E ratio for one stock may be an acceptable ratio, depending on the company’s growth characteristics. 
+
+#### Page 105-106 <> Measures of Value
+Rule 1. 
+- A dividend yield that is historically high for that particular stock, and has repeatedly signaled the bottom of a major declining trend in the price of that stock. 
+Rule 2. 
+- A P/E ratio that is historically low for that particular stock, and is below the multiple for the Dow Jones Industrial Average.
+- The only exception to this rule would be growth stocks with consistent records of rising earnings that are advancing faster than the market average and, therefore, can command higher-than-average P/E ratios. 
+Rule 3. 
+- A strong financial position with a ratio of current assets to current liabilities of at least two to one, and a debt-to-equity ratio of no more than 50 percent debt to equity. 
+Rule 4. 
+- A price that is no higher than one-third above the book value of the company—and the closer to book value, the better. 
+- Again, this fourth rule can be broken in the case of companies with proven, superior, long-term growth characteristics.
+
+Wright, Kelley. Dividends Still Don't Lie: The Truth About Investing in Blue Chip Stocks and Winning in the Stock Market (pp. 105-106). (Function). Kindle Edition. 
 
 
-Investing Goals (p. 25)
-- If you know what your goals and objectives are, you are well on your way to achieving investment success. 
-- At the end of the day, successful investing is realized by three activities:
-  1. Know the end goal(s) of why you are investing; 
-  2. Use an investment approach that makes sense to you and can generate returns sufficient to meet your goals; 
-  3. Keep an eye on taxes and expenses.
+## Chapter 6: Value & The Stock Market
 
+> “In times like these, it helps to recall that there have always been times like these.”
 
-Future Cash Needs (p. 32)
-- Once you have the end in mind there is only one thing you need to understand about investing:
-- The sole purpose of investing is to grow your capital and income base to meet a current or future cash need.
+#### Page 118-119 <> Undervalue & Overvalue Cycles
+- Each stock has a unique profile of undervalue and overvalue; that is, distinctive high- and low-yield characteristics
+- No two profiles are identical, each stock must be studied on an individual basis 
+- Investors who identify undervalued stage vs overvalued stage accomplish three objectives:
+  1. Minimize downside risk in the stock market.
+  2. Maximize upside potential for capital gains. 
+  3. Maximize growth of dividend income by buying maximum dividends at the lowest price possible. 
+- The time for a stock to rise from undervalue to overvalue has fluctuated
 
+## Chapter 7: Finding Undervalued & Overvalued Stocks
 
-Income Generation (p. 23)
-- Generating sufficient cash to meet your needs will be a primary objective until you die 
-- During the employment years, you must make wages, salaries, and bonuses do double duty, providing for current needs while investing for the future. 
-- Optimally, the invested cash will generate sufficient interest, dividends, and capital appreciation to meet your future needs when your wages, salaries, and bonuses are no longer your primary sources of income. 
-- Your long-term challenge then will be to balance your cash flow between your current cash needs and your need to accumulate cash for the future. 
-- Your level of success in this endeavor can be positively impacted by a modicum of financial planning.
-
-
-Dividend Valuation (p. 29)
-- According to the Dividend-Yield Theory, the price of a stock is driven by its yield.
-
-
-Dividend Yield To Predict Stock Value (p. 51)
-- The underlying premise of the dividend-value strategy is that the dividend yield is the major driver for the price of a stock.
-
-Overvalued vs Undervalued (p. 62)
-- As a general rule, a stock is overvalued when it has a relatively high price and a low dividend yield. 
-- It is undervalued when it has a relatively low price and a high dividend yield.
-
-
-Dividend Value Depends On Company Norms (p. 125)
+#### Page 146 <> Value Profile
 - Some stocks are undervalued when their yields are 4 percent, 5 percent, or 6 percent. 
 - Others may be equally undervalued on the basis of their historic profiles of dividend yield when their yields are 1 percent, 2 percent, or 3 percent. 
 - The point is that each stock has established its own profile of value, its own individual parameters of dividend yield, and each stock must be evaluated individually.
- 
 
-Stock Investing
-- When an investor buys shares of stock, he buys part ownership of a corporation. 
-- The return on a stock investment comes in two forms:
-  1. Capital appreciation (an increase in share price) and dividends, which we will discuss in greater detail shortly. 
-  2. Unlike a fixed-income investment, common stocks pay no fixed rate of interest and offer no guarantees for the return of capital.
+## Chapter 8: Value, Cycles & Dow Jones Averages
+
+
+## Chapter 9: Developing a Successful Stock Strategy
+#### Page 188 <> Discipline
+- Investors also don’t have to be particularly talented, but they do have to be disciplined. 
+- At the end of the day, if you work hard and are smart enough to save money, then you are entirely capable of managing it.
+
+#### Page 193 <> Goals
+- Preservation of Capital
+- Income Generation
+- Growth of Capital & Income (Wealth Accumulation)
+
+#### Page 208-209 <> Diversity
+- Portfolio of 25 stocks diversified across 25 separate industries or sectors would limit the overall portfolio exposure to only 4 percent in any one industry or sector. 
+- Under this scenario an investor could suffer a total loss (an improbable but not impossible occurrence) in any one position and emerge relatively unscathed.
+
+
+## Chapter 10: Building & Managing the Dividend-Value Portfolio
+
+#### Page 225 <> Blue Chip
+- Blue chips with low debt levels and higher returns on equity will be more stable in terms of share price during periods of rising interest rates.
+
+## Chapter 11: The Stock Market & Economy
+
+
+## Chapter 12: Q&A
+
+
+## Chapter 13: Conclusion
 
