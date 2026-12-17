@@ -16,3 +16,4 @@ def legacy_api_get(url: str, ticker: str, timeout: int = 10) -> dict:
     except ValueError:
         print(f"Invalid JSON response for ticker {ticker}")
     return {}
+
