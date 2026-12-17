@@ -3,7 +3,7 @@
 
 
 # Personal Testing Or Directories to not Push to git
-test/**
+z-nogit--test/**
 z-nogit**
 
 
